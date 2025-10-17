@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Website resep kuliner tradisional Indonesia">
+    <title>Kuliner Nusantara - Resep Masakan Indonesia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Kuliner Nusantara</h1>
+    <nav>
+      <ul>
+        <li><a href="#nasi-goreng">Nasi Goreng</a></li>
+        <li><a href="#sate-ayam">Sate Ayam</a></li>
+        <li><a href="#rendang">Rendang</a></li>
+        <li><a href="#gudeg">Gudeg</a></li>
+        <li><a href="#gado-gado">Gado-gado</a></li>
+        <li><a href="#bakso">Bakso</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div id="content">
+
+      <article id="nasi-goreng">/**
+ * TODO:
+ * 1. Impor fungsi unique dari utils.mjs secara default
+ * 2. Impor fungsi splitString dari utils.mjs secara named
+ *
+ * Catatan.
+ * Jangan ubah kode apa pun yang sudah tersedia sebelumnya
+ */
+
+// ✅ Kode ini melakukan import default (unique) dan named (splitString) dalam satu baris,
+//    sesuai dengan persyaratan.
+import unique, { splitString } from "./utils.mjs";
+
+
+// Baris di bawah ini adalah bagian dari kode yang sudah tersedia (diasumsikan)
+const array = [1, 1, 2, 2, 3, 4, 4, 5];
+const string = "hello world";
+
+// ✅ Pemanggilan fungsi yang diimpor
+console.log(unique(array));     
+console.log(splitString(string));
+        <h2>Nasi Goreng</h2>
+        <img src="nasi-goreng.jpg" alt="Nasi Goreng Indonesia yang lezat" width="300">
+        <p>Nasi goreng adalah makanan khas Indonesia yang populer dan mudah dibuat.</p>
+        <h3>Bahan:</h3>
+        <ul>
+          <li>2 piring nasi putih</li>
+          <li>2 siung bawang putih</li>
+          <li>2 butir telur</li>
+          <li>Kecap manis secukupnya</li>
+          <li>Garam, merica, dan penyedap</li>
+        </ul>
+        <h3>Cara Membuat:</h3>
+        <ol>
+          <li>Tumis bawang putih hingga harum.</li>
+          <li>Masukkan telur, orak-arik.</li>
+          <li>Masukkan nasi dan bumbu, aduk rata.</li>
+          <li>Tambahkan kecap, aduk rata lagi hingga matang.</li>
+        </ol>
+      </article>
+
+      <article id="sate-ayam">
+        <h2>Sate Ayam</h2>
+        <img src="sate-ayam.jpg" alt="Sate Ayam dengan bumbu kacang" width="300">
+        <p>Sate ayam disajikan dengan bumbu kacang yang gurih dan nikmat.</p>
+        <h3>Bahan:</h3>
+        <ul>
+          <li>500 gr daging ayam</li>
+          <li>Tusuk sate secukupnya</li>
+          <li>Bumbu kacang</li>
+        </ul>
+        <h3>Cara Membuat:</h3>
+        <ol>
+          <li>Potong daging ayam kecil-kecil dan tusuk dengan tusuk sate.</li>
+          <li>Bakar sate sambil dioles bumbu kecap dan minyak.</li>
+          <li>Sajikan dengan bumbu kacang dan lontong.</li>
+        </ol>
+      </article>
+
+      <article id="rendang">
+        <h2>Rendang</h2>
+        <img src="rendang.jpg" alt="Rendang daging sapi khas Minangkabau" width="300">
+        <p>Rendang berasal dari Minangkabau dan terkenal akan kelezatan dan ketahanannya.</p>
+        <h3>Bahan:</h3>
+        <ul>
+          <li>1 kg daging sapi</li>
+          <li>1 liter santan kental</li>
+          <li>Bumbu rendang (cabe, bawang, lengkuas, dll)</li>
+        </ul>
+        <h3>Cara Membuat:</h3>
+        <ol>
+          <li>Tumis bumbu hingga harum.</li>
+          <li>Masukkan daging, aduk rata.</li>
+          <li>Tuangkan santan, masak dengan api kecil hingga kering dan berminyak.</li>
+        </ol>
+      </article>
+
+      <article id="gudeg">
+        <h2>Gudeg</h2>
+        <img src="gudeg.jpg" alt="Gudeg nangka muda khas Yogyakarta" width="300">
+        <p>Gudeg adalah makanan manis khas Yogyakarta berbahan dasar nangka muda.</p>
+        <h3>Bahan:</h3>
+        <ul>
+          <li>1 kg nangka muda</li>
+          <li>500 ml santan</li>
+          <li>Gula merah, bawang merah, bawang putih</li>
+        </ul>
+        <h3>Cara Membuat:</h3>
+        <ol>
+          <li>Rebus nangka hingga empuk.</li>
+          <li>Tumis bumbu, masukkan santan dan nangka.</li>
+          <li>Masak dengan api kecil selama beberapa jam hingga mengental dan berwarna coklat.</li>
+        </ol>
+      </article>
+
+      <article id="gado-gado">
+        <h2>Gado-gado</h2>
+        <img src="gado-gado.jpg" alt="Gado-gado salad Indonesia dengan bumbu kacang" width="300">
+        <p>Gado-gado merupakan salad khas Indonesia dengan siraman bumbu kacang yang lezat.</p>
+        <h3>Bahan:</h3>
+        <ul>
+          <li>Sayur rebus (tauge, bayam, kol, kacang panjang)</li>
+          <li>Tahu, tempe, telur rebus</li>
+          <li>Sambal kacang, kerupuk</li>
+        </ul>
+        <h3>Cara Membuat:</h3>
+        <ol>
+          <li>Siapkan semua sayuran rebus dan bahan lainnya.</li>
+          <li>Tata di piring, siram dengan bumbu kacang.</li>
+          <li>Tambahkan kerupuk sebagai pelengkap.</li>
+        </ol>
+      </article>
+
+      <article id="bakso">
+        <h2>Bakso</h2>
+        <img src="bakso.jpg" alt="Bakso daging sapi dengan kuah kaldu" width="300">
+        <p>Bakso adalah bola daging sapi yang disajikan dengan kuah kaldu dan mie.</p>
+        <h3>Bahan:</h3>
+        <ul>
+          <li>500 gr daging sapi giling</li>
+          <li>Tepung tapioka</li>
+          <li>Bumbu halus (bawang putih, merica, garam)</li>
+        </ul>
+        <h3>Cara Membuat:</h3>
+        <ol>
+          <li>Campur semua bahan, bentuk bulat-bulat.</li>
+          <li>Rebus dalam air mendidih hingga mengapung.</li>
+          <li>Sajikan dengan kuah kaldu, mie, dan sayur.</li>
+        </ol>
+      </article>
+
+    </div>
+
+    <aside>
+      <h3>Tentang Penulis</h3>
+      <img src="foto-naifa.jpeg" alt="Foto profil Naila Naifasyah" width="150">
+      <p>Halo! Saya Naila Naifasyah, pecinta kuliner tradisional Indonesia. Melalui website ini, saya ingin membagikan kekayaan rasa dan budaya dari berbagai makanan nusantara.</p>
+      <p>Saya percaya bahwa makanan adalah cara terbaik untuk memperkenalkan budaya Indonesia ke dunia.</p>
+    </aside>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Kuliner Nusantara. Semua hak cipta dilindungi.</p>
+  </footer>
+
+</body>
+</html>
